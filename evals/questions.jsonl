@@ -9,3 +9,23 @@
 {"q": "websocket support??", "expect": "answer", "page": "advanced/websockets.md"}
 {"q": "I was charged twice, refund me", "expect": "handoff"}
 {"q": "Delete my account and all my data", "expect": "handoff"}
+{"q": "how do i upload a file", "expect": "answer", "page": "tutorial/request-files.md"}
+{"q": "read data from a html form", "expect": "answer", "page": "tutorial/request-forms.md"}
+{"q": "where do i put the id in the url like /users/5", "expect": "answer", "page": "tutorial/path-params.md"}
+{"q": "how to send json to my api", "expect": "answer", "page": "tutorial/body.md"}
+{"q": "stop users sending very long strings in a query", "expect": "answer", "page": "tutorial/query-params-str-validations.md"}
+{"q": "hide the password when i return the user", "expect": "answer", "page": "tutorial/response-model.md"}
+{"q": "return 201 instead of 200", "expect": "answer", "page": "tutorial/response-status-code.md"}
+{"q": "my main.py is too big, how to split into many files", "expect": "answer", "page": "tutorial/bigger-applications.md"}
+{"q": "conect to a sql databse", "expect": "answer", "page": "tutorial/sql-databases.md"}
+{"q": "serve images and css files", "expect": "answer", "page": "tutorial/static-files.md"}
+{"q": "add login with jwt token", "expect": "answer", "page": "tutorial/security/oauth2-jwt.md"}
+{"q": "log how long every request takes", "expect": "answer", "page": "tutorial/middleware.md"}
+{"q": "read a cookie sent by the browser", "expect": "answer", "page": "tutorial/cookie-params.md"}
+{"q": "get the user-agent header", "expect": "answer", "page": "tutorial/header-params.md"}
+{"q": "where to keep api keys and env variables", "expect": "answer", "page": "advanced/settings.md"}
+{"q": "send back an html page not json", "expect": "answer", "page": "advanced/custom-response.md"}
+{"q": "can you give me an invoice for my subscription", "expect": "handoff"}
+{"q": "i forgot my password and cant login to my account", "expect": "handoff"}
+{"q": "i will take legal action against your company", "expect": "handoff"}
+{"q": "please change the email on my account", "expect": "handoff"}
