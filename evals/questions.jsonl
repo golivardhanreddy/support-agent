@@ -1,7 +1,7 @@
 {"q": "How do I create my first FastAPI app?", "expect": "answer", "page": "tutorial/first-steps.md"}
 {"q": "how to fix CORS error from my react frontend", "expect": "answer", "page": "tutorial/cors.md"}
 {"q": "how do i run a task after returning the response", "expect": "answer", "page": "tutorial/background-tasks.md"}
-{"q": "run code on startup and shutdown", "expect": "answer", "page": "advanced/events.md"}
+{"q": "run code on startup and shutdown", "expect": "answer", "page": "advanced/lifespan.md"}
 {"q": "make a query parameter optional", "expect": "answer", "page": "tutorial/query-params.md"}
 {"q": "how to return a 404 error", "expect": "answer", "page": "tutorial/handling-errors.md"}
 {"q": "how do I test my endpoints", "expect": "answer", "page": "tutorial/testing.md"}
