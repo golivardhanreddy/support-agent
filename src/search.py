@@ -13,10 +13,10 @@ def words(text):
 def include_code(match):
     """The docs pull code from other files. Put the real code back in."""
     path = ROOT / "docs_src" / match.group(1)
-    return f"```python\n{path.read_text()}\n```" if path.exists() else ""
+    return f"```python\n{path.read_text(encoding='utf-8')}\n```" if path.exists() else ""
 
 def split_page(path):
-    text = re.sub(r"\{\*\s*\S*?docs_src/(\S+).*?\*\}", include_code, path.read_text())
+    text = re.sub(r"\{\*\s*\S*?docs_src/(\S+).*?\*\}", include_code, path.read_text(encoding='utf-8'))
     page = path.relative_to(DOCS).with_suffix("").as_posix()
     title, lines, in_code = page, [], False
     for line in text.splitlines() + ["# end"]:
