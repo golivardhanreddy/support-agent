@@ -13,3 +13,6 @@ tickets.jsonl
 logs/
 backups/
 *.log
+
+# Extra venv backup
+.venv-*/
