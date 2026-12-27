@@ -3,3 +3,13 @@
 data/
 __pycache__/
 tickets.jsonl
+
+# Local backups
+*.bak
+*.backup
+*.before-*
+
+# Runtime / generated
+logs/
+backups/
+*.log
